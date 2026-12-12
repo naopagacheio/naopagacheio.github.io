@@ -21,7 +21,7 @@ h2{font-size:19px;margin:26px 0 10px}.grid{display:grid;grid-template-columns:1f
 .bar{position:fixed;left:0;right:0;bottom:0;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(20,33,61,.96);box-shadow:0 -4px 16px rgba(0,0,0,.3)}
 .bar.on{display:grid;grid-template-columns:1fr 1fr}.bar .btn{padding:12px 6px}.bar .btn b{font-size:16px}.bar .btn span{display:none}
 footer{font-size:12px;opacity:.65;margin-top:22px;line-height:1.4}</style><script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','1875463887101902');fbq('track','PageView');
-document.addEventListener('click',function(e){var a=e.target.closest('a[data-lead]');if(a)fbq('track','Lead',{content_name:a.dataset.lead});});</script></head>
+document.addEventListener('click',function(e){var a=e.target.closest('a[data-lead]');if(!a)return;fbq('track','Lead',{content_name:a.dataset.lead});if(e.ctrlKey||e.metaKey||e.shiftKey||e.button)return;e.preventDefault();setTimeout(function(){location.href=a.href;},300);});</script></head>
 <body><main><div class="tag">NÃO PAGA CHEIO</div>
 <h1>Pare de pagar caro no <mark>café, energético e limpeza</mark></h1>
 <p class="sub">A gente garimpa as melhores ofertas do Mercado Livre, Amazon e Shopee e manda no grupo, todo dia. Já saiu oferta com até <b>64% OFF</b>.</p>
